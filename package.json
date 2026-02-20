@@ -5,6 +5,11 @@
   "packageManager": "pnpm@8.15.0",
   "scripts": {
     "dev": "pnpm -r dev",
-    "build": "pnpm -r build"
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "demo:cli": "tsx demo/cli/index.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0"
   }
 }

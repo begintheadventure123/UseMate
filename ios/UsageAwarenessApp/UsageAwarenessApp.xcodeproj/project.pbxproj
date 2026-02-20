@@ -1,0 +1,475 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1000001 /* UsageAwarenessAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000001 /* UsageAwarenessAppApp.swift */; };
+		A1000002 /* InputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000002 /* InputView.swift */; };
+		A1000003 /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000003 /* ResultView.swift */; };
+		A1000005 /* ViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000006 /* ViewModels.swift */; };
+		A1000004 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A2000004 /* Assets.xcassets */; };
+
+		A1000010 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000010 /* Models.swift */; };
+		A1000011 /* Catalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000011 /* Catalog.swift */; };
+		A1000012 /* Engine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000012 /* Engine.swift */; };
+
+		A1000020 /* EngineSwiftTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000020 /* EngineSwiftTests.swift */; };
+
+		A1000030 /* EngineSwift.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A3000001 /* EngineSwift.framework */; };
+		A1000031 /* EngineSwift.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A3000001 /* EngineSwift.framework */; };
+		A1000032 /* EngineSwift.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = A3000001 /* EngineSwift.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A2000001 /* UsageAwarenessAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageAwarenessAppApp.swift; sourceTree = "<group>"; };
+		A2000002 /* InputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputView.swift; sourceTree = "<group>"; };
+		A2000003 /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultView.swift; sourceTree = "<group>"; };
+		A2000004 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A2000005 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A2000006 /* ViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModels.swift; sourceTree = "<group>"; };
+
+		A2000010 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		A2000011 /* Catalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Catalog.swift; sourceTree = "<group>"; };
+		A2000012 /* Engine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Engine.swift; sourceTree = "<group>"; };
+
+		A2000020 /* EngineSwiftTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngineSwiftTests.swift; sourceTree = "<group>"; };
+
+		A3000000 /* UsageAwarenessApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = UsageAwarenessApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A3000001 /* EngineSwift.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = EngineSwift.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A3000002 /* UsageAwarenessAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = UsageAwarenessAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A4000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000030 /* EngineSwift.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A8000006 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000031 /* EngineSwift.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A8000008 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				A1000032 /* EngineSwift.framework in Embed Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXGroup section */
+		A5000000 = {
+			isa = PBXGroup;
+			children = (
+				A5000001 /* UsageAwarenessApp */,
+				A5000002 /* EngineSwift */,
+				A5000003 /* UsageAwarenessAppTests */,
+				A5000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+
+		A5000001 /* UsageAwarenessApp */ = {
+			isa = PBXGroup;
+			path = UsageAwarenessApp;
+			sourceTree = "<group>";
+			children = (
+				A2000001 /* UsageAwarenessAppApp.swift */,
+				A2000002 /* InputView.swift */,
+				A2000003 /* ResultView.swift */,
+				A2000006 /* ViewModels.swift */,
+				A2000004 /* Assets.xcassets */,
+				A2000005 /* Info.plist */,
+			);
+		};
+
+		A5000002 /* EngineSwift */ = {
+			isa = PBXGroup;
+			path = UsageAwarenessApp/EngineSwift;
+			sourceTree = "<group>";
+			children = (
+				A2000010 /* Models.swift */,
+				A2000011 /* Catalog.swift */,
+				A2000012 /* Engine.swift */,
+			);
+		};
+
+		A5000003 /* UsageAwarenessAppTests */ = {
+			isa = PBXGroup;
+			path = UsageAwarenessAppTests;
+			sourceTree = "<group>";
+			children = (
+				A2000020 /* EngineSwiftTests.swift */,
+			);
+		};
+
+		A5000004 /* Products */ = {
+			isa = PBXGroup;
+			sourceTree = "<group>";
+			children = (
+				A3000000 /* UsageAwarenessApp.app */,
+				A3000001 /* EngineSwift.framework */,
+				A3000002 /* UsageAwarenessAppTests.xctest */,
+			);
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A6000000 /* UsageAwarenessApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7000000 /* Build configuration list for PBXNativeTarget "UsageAwarenessApp" */;
+			buildPhases = (
+				A8000000 /* Sources */,
+				A4000001 /* Frameworks */,
+				A8000001 /* Resources */,
+				A8000008 /* Embed Frameworks */,
+			);
+			dependencies = (
+				A9000000 /* PBXTargetDependency */,
+			);
+			name = UsageAwarenessApp;
+			productName = UsageAwarenessApp;
+			productReference = A3000000 /* UsageAwarenessApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+
+		A6000001 /* EngineSwift */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7000001 /* Build configuration list for PBXNativeTarget "EngineSwift" */;
+			buildPhases = (
+				A8000002 /* Sources */,
+				A8000003 /* Headers */,
+				A8000004 /* Resources */,
+			);
+			dependencies = (
+			);
+			name = EngineSwift;
+			productName = EngineSwift;
+			productReference = A3000001 /* EngineSwift.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+
+		A6000002 /* UsageAwarenessAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7000002 /* Build configuration list for PBXNativeTarget "UsageAwarenessAppTests" */;
+			buildPhases = (
+				A8000005 /* Sources */,
+				A8000006 /* Frameworks */,
+				A8000007 /* Resources */,
+			);
+			dependencies = (
+				A9000001 /* PBXTargetDependency */,
+			);
+			name = UsageAwarenessAppTests;
+			productName = UsageAwarenessAppTests;
+			productReference = A3000002 /* UsageAwarenessAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A6000000 = { CreatedOnToolsVersion = 15.0; };
+					A6000001 = { CreatedOnToolsVersion = 15.0; };
+					A6000002 = { CreatedOnToolsVersion = 15.0; };
+				};
+			};
+			buildConfigurationList = A7000003 /* Build configuration list for PBXProject "UsageAwarenessApp" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			mainGroup = A5000000;
+			productRefGroup = A5000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A6000000 /* UsageAwarenessApp */,
+				A6000001 /* EngineSwift */,
+				A6000002 /* UsageAwarenessAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A8000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000004 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A8000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A8000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A8000000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000001 /* UsageAwarenessAppApp.swift in Sources */,
+				A1000002 /* InputView.swift in Sources */,
+				A1000003 /* ResultView.swift in Sources */,
+				A1000005 /* ViewModels.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A8000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000010 /* Models.swift in Sources */,
+				A1000011 /* Catalog.swift in Sources */,
+				A1000012 /* Engine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A8000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000020 /* EngineSwiftTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A9000000 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A6000001 /* EngineSwift */;
+			targetProxy = A9000002 /* PBXContainerItemProxy */;
+		};
+
+		A9000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A6000001 /* EngineSwift */;
+			targetProxy = A9000003 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXContainerItemProxy section */
+		A9000002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A6000001;
+			remoteInfo = EngineSwift;
+		};
+
+		A9000003 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A6000001;
+			remoteInfo = EngineSwift;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin XCBuildConfiguration section */
+		A7000100 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = UsageAwarenessApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.dailycost.UsageAwarenessApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+
+		A7000101 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = UsageAwarenessApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.dailycost.UsageAwarenessApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+
+		A7000200 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEFINES_MODULE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dailycost.EngineSwift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+
+		A7000201 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEFINES_MODULE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dailycost.EngineSwift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+
+		A7000300 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				INFOPLIST_FILE = UsageAwarenessApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dailycost.UsageAwarenessAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/UsageAwarenessApp.app/UsageAwarenessApp";
+			};
+			name = Debug;
+		};
+
+		A7000301 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				INFOPLIST_FILE = UsageAwarenessApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dailycost.UsageAwarenessAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/UsageAwarenessApp.app/UsageAwarenessApp";
+			};
+			name = Release;
+		};
+
+		A7000400 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+
+		A7000401 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A7000000 /* Build configuration list for PBXNativeTarget "UsageAwarenessApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7000100 /* Debug */,
+				A7000101 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+
+		A7000001 /* Build configuration list for PBXNativeTarget "EngineSwift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7000200 /* Debug */,
+				A7000201 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+
+		A7000002 /* Build configuration list for PBXNativeTarget "UsageAwarenessAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7000300 /* Debug */,
+				A7000301 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+
+		A7000003 /* Build configuration list for PBXProject "UsageAwarenessApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7000400 /* Debug */,
+				A7000401 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin PBXHeadersBuildPhase section */
+		A8000003 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+	};
+	rootObject = A1000000 /* Project object */;
+}

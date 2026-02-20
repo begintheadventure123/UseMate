@@ -1,34 +1,56 @@
 # Usage Awareness Engine - Product Specification
 
-## Problem Statement
-Users want to understand how long items last and what their usage means when
-normalized to a daily scale. Without a consistent model, usage comparisons are
-inconsistent and assumptions remain implicit.
+## Core Idea
+Usage Awareness Engine helps users understand how things are used in daily life
+by normalizing usage into a daily perspective and making uncertainty explicit.
+The system focuses on usage, not ownership or purchase.
 
-## Why "Usage" Is the Core Abstraction
-Usage provides a shared unit for comparing items across categories. It captures
-frequency and duration in a way that can be normalized and explained.
+## Core Principles
+1. The system does not aim to be precise. It aims to be reasonable,
+   explainable, consistent, and adjustable by users.
+2. All outputs are estimates, not facts.
+   - Always output ranges (min / median / max), never single-point values.
+   - Always include assumptions.
+   - Always include a confidence level.
+3. Uncertainty is a feature, not a flaw.
+   - Do not hide uncertainty.
+   - Do not fake precision.
+   - Do not present estimates as authoritative truth.
+4. This is a domain-driven design system. Core domain concepts define the
+   language of the entire product and must not be casually changed for UI,
+   convenience, or AI prompting.
 
-## Definition of Usage Awareness
-Usage Awareness is the ability to represent item consumption as a set of explicit
-assumptions, normalize those assumptions to a daily baseline, and express the
-result as a range with a stated confidence level.
+## Core Domain Concepts (Shared Contracts)
+These types describe real-world concepts and are used across engine logic, UI,
+AI reasoning, persistence, and APIs. Breaking changes must be treated as
+domain-level decisions.
 
-## Core Components of the Engine
-### Usage Assumptions
-A structured set of statements describing typical usage frequency and duration.
+- Range { min, median, max }
+- UsageModel
+- DailyCostEstimate
+- Confidence ("low" | "medium" | "high")
+- Unit ("item" | "ml" | "g")
 
-### Normalization to Daily Scale
-A transformation that expresses usage in daily terms to enable comparison and
-aggregation.
+## What the Engine Does
+- Models typical usage patterns by category (UsageModel).
+- Normalizes usage to a daily scale.
+- Estimates daily cost or daily usage as a range.
+- Makes assumptions explicit and visible.
+- Allows user adjustment ("I use more / I use less").
 
-### Estimation (Ranges & Confidence)
-Outputs are ranges with a confidence label. Ranges encode variability, and the
-confidence label reflects the strength of assumptions.
+## What the Engine Does Not Do
+- Does not provide health, medical, or financial advice.
+- Does not say "you should" or "you must."
+- Does not claim correctness or authority.
+- Does not try to be exact or personalized by default.
+- Does not silently infer without explanation.
 
-### User Adjustment
-User-provided inputs override default assumptions. The engine must accept these
-inputs without reinterpretation.
+## Implementation Guidelines
+- Prefer pure, deterministic functions.
+- Same input must always produce the same output.
+- Avoid randomness and hidden state.
+- Logic must be explainable step-by-step.
+- User input always has higher priority than defaults.
 
 ## Trust Model
 The engine is trusted to be consistent and transparent, not to be authoritative.

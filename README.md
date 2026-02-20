@@ -19,10 +19,17 @@ DailyCost does not:
 - Replace user judgment or direct measurement
 
 ## Repository Structure
-- `apps/` holds the mobile application.
 - `packages/` contains reusable TypeScript packages, including the core engine.
 - `services/` is reserved for future backend services (stub only).
 - `docs/` contains product documentation and execution plans.
+- `ios/UsageAwarenessApp` holds the native SwiftUI iOS app (Week 4).
+
+## iOS App (SwiftUI)
+The Week 4 product skeleton is a native SwiftUI app located at
+`ios/UsageAwarenessApp`. It uses a Swift port of the deterministic engine so
+the UI stays smooth, offline, and honest about uncertainty. The TypeScript
+engine in `packages/usage-awareness-engine` remains the source of truth for
+logic and catalog values.
 
 ## Current Status (Week 1 - Foundation)
 Week 1 is focused on defining the Usage Awareness Engine contract, establishing
